@@ -4,7 +4,7 @@ A reproducible machine learning pipeline for customer churn prediction using the
 
 This project started as a notebook-based churn analysis and was refactored into a modular, source-code-backed workflow. The final project includes data auditing, cleaning, preprocessing, EDA, train/validation/test splitting, baseline modeling, advanced models, hyperparameter tuning, ensemble modeling, threshold optimization, diagnostics, CLI commands, tests, Docker support, and report-ready outputs.
 
-Repository: https://github.com/aleksiakolo/customer-churn-prediction
+Repository: https://github.com/Arushi-anand/customer-churn-prediction
 
 ---
 
